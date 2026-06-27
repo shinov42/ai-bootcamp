@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tools-server": {
+      "command": "npx",
+      "args": ["ts-node", "mcp/tools-server.ts"],
+      "cwd": "."
+    }
+  }
+}
